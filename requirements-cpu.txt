@@ -1,6 +1,6 @@
 # CPU analyses: replay statistics, fair comparison, figures, tests
 numpy==2.5.4
-pyarrow==26.0.0
+pyarrow==26.0.1
 scipy==1.18.1
 scikit-learn==1.9.1
 matplotlib==3.11.2
